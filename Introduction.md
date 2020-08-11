@@ -9,7 +9,7 @@ L’échelle de reproduction est d’environ 1/4 , 77 cm de long, contre 3 mètr
 
 Chaque pièce doit donc être **redessinée avec la plus grande précision possible** tout en prenant compte les multiples contraintes physiques liés à la réalisation. En effet, quelques adaptations mécaniques et électriques sont appliquées, mais tout en restant très proche du modèle original.
 
-![](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Mars2020_rover_2.png)
+![](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/DIY_3D.png)
 
 Ce projet rentre dans une démarche de conception & réalisation numérique du type DIY “Do It yourself” (faites le vous-même) en lien avec l’activité des nombreux Fablabs.
 La majorité des pièces sont réalisées en **impression 3D** ou en **découpe Laser**, ce qui rend facile et très accessible leur production. 
