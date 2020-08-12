@@ -81,11 +81,14 @@ Une image de 9000x5063 px au format Png de 348 Mega octets !
 
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_3D_download.png" height="200">
 		
-  ​		Fichiers en téléchargement au format : glTF(glb), USDZ
-  ​		Modèle 3D au format STL pour l’impression en version “Large” et “Small” avec instructions de montage .
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_3DPrint.png" height="200">
+Fichiers en téléchargement au format : glTF(glb), USDZ
 
-  ​		Possibilité d’intégrer le modèle 3D dans une page web :
+Modèle 3D au format STL pour l’impression en version “Large” et “Small” avec instructions de montage .
+
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_3DPrint.png" height="200">
+
+Possibilité d’intégrer le modèle 3D dans une page web :
 
 ```html
 <iframe src="https://mars.nasa.gov/gltf_embed/24584" width="100%" height="450px" frameborder="0" />
