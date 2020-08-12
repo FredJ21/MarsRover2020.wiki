@@ -1,4 +1,5 @@
 Voici quelques liens web intéressants qui ont contribué à la réalisation du projet.
+
 Cette liste n'est évidement pas exhaustive, mais regroupe beaucoup d'information très précieuses.
 
   
@@ -35,12 +36,16 @@ Cette liste n'est évidement pas exhaustive, mais regroupe beaucoup d'informatio
 
 ## Des images en Haute définition 
 
-  ​		https://mars.nasa.gov/resources/computer-design-drawing-for-nasas-2020-mars-rover/
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Design_download.png" height="200">
+https://mars.nasa.gov/resources/computer-design-drawing-for-nasas-2020-mars-rover/
 
-  ​		https://mars.nasa.gov/resources/8223/mars-2020-rover-artists-concept/
-  ​		Une image de 9000x5063 px au format Png de 348 Mega octets !
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Artist_concept.png" height="200">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Design_download.png" height="200">
+
+
+https://mars.nasa.gov/resources/8223/mars-2020-rover-artists-concept/
+
+Une image de 9000x5063 px au format Png de 348 Mega octets !
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Artist_concept.png" height="200">
 
 
 
@@ -48,18 +53,21 @@ Cette liste n'est évidement pas exhaustive, mais regroupe beaucoup d'informatio
 
 ## Les modèles 3D Curiosity
 
-  ​		https://mars.nasa.gov/msl/rover-3d/ (en ligne)
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Online_1.png" height="150">
+https://mars.nasa.gov/msl/rover-3d/ (en ligne)
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Online_1.png" height="150">
 
 
 
-  ​		https://mars.nasa.gov/gltf_embed/24584/ (en ligne)
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Online_2.png" height="150">
+https://mars.nasa.gov/gltf_embed/24584/ (en ligne)
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_Online_2.png" height="150">
 
 
 
-  ​		https://mars.nasa.gov/resources/24584/curiosity-rover-3d-model/
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_3D_download.png" height="200">
+https://mars.nasa.gov/resources/24584/curiosity-rover-3d-model/
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Curiosity_3D_download.png" height="200">
 		
   ​		Fichiers en téléchargement au format : glTF(glb), USDZ
   ​		Modèle 3D au format STL pour l’impression en version “Large” et “Small” avec instructions de montage .
@@ -75,11 +83,13 @@ Cette liste n'est évidement pas exhaustive, mais regroupe beaucoup d'informatio
 
 ## Les modèles 3D Perseverance
 
-  ​		https://mars.nasa.gov/resources/25042/mars-perseverance-rover-3d-model/
-  ​		<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Perseverance_3D_download.png" height="200">
+https://mars.nasa.gov/resources/25042/mars-perseverance-rover-3d-model/
 
-  ​		Fichiers en téléchargement au format : glTF, USDZ
-  ​		Possibilité d’intégrer le modèle 3D dans une page web :
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images/Perseverance_3D_download.png" height="200">
+
+Fichiers en téléchargement au format : glTF, USDZ
+
+Possibilité d’intégrer le modèle 3D dans une page web :
 
 ```html
 <iframe src="https://mars.nasa.gov/gltf_embed/25042" width="100%" height="450px" frameborder="0" />
