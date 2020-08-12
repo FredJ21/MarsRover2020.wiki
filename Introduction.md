@@ -5,11 +5,11 @@ Ce robot à 6 roues, d’une masse d’environ 1050 Kg, est le prédécesseur de
 
 Mars 2020 a été lancé depuis la base de Cape Canaveral, en Floride, à l’aide d’une fusée Atlas V 541, le 30 juillet 2020 pour atteindre la planète rouge le 18 février 2021.
 
-Cette mission est dans la continuité des nombreuses autres sondes et robots roulants (Rover) déjà expédiés sur Mars : 
+Cette mission est dans la continuité des nombreuses autres sondes et robots roulants (Rover) déjà expédiés par la NASA sur la planète Mars : 
 * 1996 -  Mars Pathfinder / Sojourner (10,6kg)
 * 2003 -  Spirit et Opportunity (MER : Mars Exploration Rover - 185Kg ) 
 * 2011 -  Curiosity (MLS : Mars Science Laboratory - 900kg)
-* 2020 -  Mars Rover 2020, qui n’a pas encore vraiment de nom (plus d’une tonne !)
+* 2020 -  Mars Rover 2020 Perseverance (plus d’une tonne !)
 
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/images//0_Rovers.png"  height="350">
 
