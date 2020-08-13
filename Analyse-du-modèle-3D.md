@@ -11,3 +11,8 @@ Des plans de construction (ou de coupe) sont ensuite positionnés :
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/analyse_3D/Fusion_plan_3.png"  height="250">
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/analyse_3D/Fusion_plan_4.png"  height="250">
 
+***
+
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/analyse_3D/Fusion_anim.gif"  height="250">
+
+***
