@@ -38,5 +38,4 @@ Voici un rapide aperçu des principaux éléments :
 
 
 Plus d'information sur les éléments du Rover Curiosity sont disponibles ici:
-https://mars.nasa.gov/msl/rover-3d/ 
-  
+<a href="https://mars.nasa.gov/msl/rover-3d/" target="_blank"></a> 
