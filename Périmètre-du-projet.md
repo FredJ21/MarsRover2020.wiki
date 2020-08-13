@@ -1,4 +1,9 @@
-Le Rover martien est composé de plusieurs éléments :+1: 
+Le Rover martien est composé de nombreux éléments.
+
+Mon projet consiste à réaliser, dans un premier temps, **le corps** du robot, **la suspension**, **les roues**, et **la supercam** sur son mat.
+
+D'autres éléments pourront ensuite être ajoutés, afin d'ajouter des fonctionnalités et/ou accroître la fidélité du projet. 
+Voici un rapide aperçu des principaux éléments : 
 
 ### le corps du robot, d'une forme rectangulaire, au centre
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/perimetre_projet/All.png"  height="350">
@@ -31,4 +36,7 @@ Le Rover martien est composé de plusieurs éléments :+1:
 
 ***
 
+
+Plus d'information sur les éléments du Rover Curiosity sont disponibles ici:
+https://mars.nasa.gov/msl/rover-3d/ 
   
