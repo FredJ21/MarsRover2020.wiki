@@ -2,7 +2,6 @@ Le Rover martien est composé de plusieurs éléments :+1:
 
 ## le corps du robot, d'une forme rectangulaire, au centre
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/perimetre_projet/All.png"  height="350">
-
 ***
 
 * le mat et la Supercam 
