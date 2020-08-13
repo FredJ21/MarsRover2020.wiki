@@ -4,6 +4,7 @@ Menu
 - [[Introduction]]
 - [[Les différentes ressources techniques]]
 - [[Périmètre du projet]]
+- [[Analyse du modèle 3D]]
 - [[Mesures et dimensions]]
 - [[Modélisation 3D]]
 
