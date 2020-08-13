@@ -2,7 +2,7 @@ Le Rover martien est composé de nombreux éléments.
 
 Mon projet consiste à réaliser, dans un premier temps, **le corps** du robot, **la suspension**, **les roues**, et **la supercam** sur son mat.
 
-D'autres éléments pourront ensuite être ajoutés, afin d'ajouter des fonctionnalités et/ou accroître la fidélité du projet. 
+D'autres éléments pourront être ensuite ajoutés, afin d'ajouter des fonctionnalités et/ou accroître la fidélité du projet. 
 Voici un rapide aperçu des principaux éléments : 
 
 ### le corps du robot, d'une forme rectangulaire, au centre
