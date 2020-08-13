@@ -1,0 +1,3 @@
+My sidebar bar
+
+- [[Home]] 
