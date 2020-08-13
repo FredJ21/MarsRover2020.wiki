@@ -1,5 +1,5 @@
 TEST# 
 
-![Rovers](../DOC/images/0_Rovers.png)
+![Rovers](../../DOC/images/0_Rovers.png)
 
 ***
