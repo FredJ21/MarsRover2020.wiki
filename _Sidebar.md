@@ -3,7 +3,7 @@ Menu
 * [[Home]] 
 * [[Introduction]]
 * [[Les différentes ressources techniques]]
-> *[[Le JPL Open Source Rover Project]] 
+* [[Le JPL Open Source Rover Project]] 
 * [[Périmètre du projet]]
 * [[Analyse du modèle 3D]]
 * [[Mesures et dimensions]]
