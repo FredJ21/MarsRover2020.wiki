@@ -9,6 +9,7 @@ Menu
   * [[Mesures et dimensions]]
 * [[Modélisation 3D]]
   * [[Impression 3D]]
+* [[Electronique]]
 
 ***
 
