@@ -16,3 +16,11 @@ Des plans de construction (ou de coupe) sont ensuite positionnés :
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/analyse_3D/Fusion_anim.gif"  height="500">
 
 ***
+
+Les plans de construction, ainsi positionnés, peuvent maintenant être utilisés pour dessiner des croquis afin de déterminer avec précision les [[Mesures et dimensions]] des différents éléments du Rover.
+
+***
+
+
+
+***
