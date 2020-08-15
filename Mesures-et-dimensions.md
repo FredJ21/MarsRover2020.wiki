@@ -1,5 +1,5 @@
 Après mise en place des plans de construction (coupes) lors de l' [[Analyse du modèle 3D]], il est maintenant facile de dessiner des croquis afin de déterminer avec précision les Mesures et dimensions des différents éléments du Rover.
 
-<a href="../DOC/mesures/Left%20-%20Wheel%20and%20Suspension.png">
+<a href="../blob/master/DOC/mesures/Left%20-%20Wheel%20and%20Suspension.png">
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Left%20-%20Wheel%20and%20Suspension.png"  height="500">
 </a>
