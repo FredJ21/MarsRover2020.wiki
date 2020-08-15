@@ -1,6 +1,6 @@
 Afin de réaliser un ensemble de mesures des différents éléments du Rover, le modèle 3D de Curiosity (https://mars.nasa.gov/resources/24584/curiosity-rover-3d-model/) à été importé dans Fusion 360 sous la forme d'un objet de type Mesh.
 
-Cet objet Mesh à été ensuite redimensionné afin que le diamètre d'une roue atteigne 125mm.
+Cet objet Mesh à été ensuite redimensionné afin que le diamètre d'une roue atteigne 125mm. Ce qui correspond à environ une échelle 1/4 par rapport au modele original.
 
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/analyse_3D/Fusion_mesh.png"  height="500">
 
