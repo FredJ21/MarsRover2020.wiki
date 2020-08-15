@@ -10,6 +10,10 @@ Menu
 * [[Modélisation 3D]]
   * [[Impression 3D]]
 * [[Electronique]]
+  * [[Moteurs]]
+  * [[Carte Moteurs]]
+  * [[Carte Raspberry PI]]
+  * [[Batterie]]
 
 ***
 
