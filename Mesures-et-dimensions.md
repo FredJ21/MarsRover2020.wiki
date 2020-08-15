@@ -14,3 +14,37 @@ Après mise en place des plans de construction (coupes) lors de l' [[Analyse du 
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Front%20-%20Chassis%20and%20Cam.png"  height="500">
 </a>
 
+***
+
+### Vue du haut : le chassis
+
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Chassis.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Chassis.png"  height="500">
+</a>
+
+***
+
+### Vue du haut : les roues
+
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel.png"  height="500">
+</a>
+
+***
+
+### Vue du haut : les roues et suspensions
+
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel%20and%20Suspension.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel%20and%20Suspension.png"  height="500">
+</a>
+
+***
+
+### Vue du haut : autre vue des roues
+
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel%20-%20old.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/mesures/Top%20-%20Wheel%20-%20old.png"  height="500">
+</a>
+
+***
+
