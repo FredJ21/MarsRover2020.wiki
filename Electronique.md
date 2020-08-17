@@ -20,6 +20,10 @@ L'ensemble est piloté par une Raspberry PI , au centre de l'architecture
 </a>  
 
 ***
+Les modules de gestion moteur embarquent un régulateur de tension 5v de type Ubec.
+Elle peuvent donc être alimentée avec une tension de 5.5v à 26v.
+
+Les moteurs de direction Dynamixel nécessitent une tension de 7.5v. Un régulateur DC/DC est en charge de fournir le 7.5v.  
 
 ### Schéma global - Alimentation électrique 
 
