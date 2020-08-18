@@ -15,8 +15,8 @@ L'ensemble est piloté par une Raspberry PI , au centre de l'architecture
 
 ### Schéma global - Commande 
 
-<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/electro/Schema_Global_cmd.png">
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/electro/Schema_Global_cmd.png"  height="500">
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronicg/Schema_Global_cmd.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronicg/Schema_Global_cmd.png"  height="500">
 </a>  
 
 ***
@@ -27,8 +27,8 @@ Les moteurs de direction Dynamixel nécessitent une tension de 7.5v. Un régulat
 
 ### Schéma global - Alimentation électrique 
 
-<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/electro/Schema_Global_power.png">
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/DOC/electro/Schema_Global_power.png"  height="500">
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronicg/Schema_Global_power.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronicg/Schema_Global_power.png"  height="500">
 </a>  
 
 ***
