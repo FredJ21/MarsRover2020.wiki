@@ -15,5 +15,10 @@ Voici les principales caractéristiques de carte de gestion des moteurs :
 * 2 connecteurs pour moteur avec encodeur
 * 2 connecteurs pour moteur CC sans encodeur
 
+<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Schema_Motor_Driver.png">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Schema_Motor_Driver.png"  height="500">
+</a>  
+
+
 
 
