@@ -20,16 +20,10 @@ Voici les principales caractéristiques de carte de gestion des moteurs :
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Schema_Motor_Driver.png"  height="500">
 </a>
 
-### Implantation des composants sur le PCB  
+### Implantation des composants
 
 <a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Motors_Driver_PCB/MotorsDriver_PCB_components.png">
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Motors_Driver_PCB/MotorsDriver_PCB_components.png"  height="500">
-</a>
-
-### Schéma du PCB
-
-<a href="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Motors_Driver_PCB/Schema_Motor_Driver_PCB.png">
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Motors_Driver_PCB/Schema_Motor_Driver_PCB.png"  height="500">
 </a>
 
 ### PCB
