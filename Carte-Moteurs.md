@@ -1,6 +1,6 @@
 La carte de gestion des moteurs est conçue autour d'un micro contrôleur STM32F103C8T6 Blue Pill (https://stm32-base.org/boards/STM32F103C8T6-Blue-Pill) basé sur une architecture ARM Cortex-M3 cadencé à 72Mhz.
 
-Cette carte de gestion est également prévue pour être ré utilisée dans d'autres projets, certain connecteurs ou composants sont donc optionnels selon le cas d'usage.
+Cette carte de gestion est prévue pour être ré utilisée dans d'autres projets, certain connecteurs ou composants sont donc optionnels selon le cas d'usage.
 
 Voici les principales caractéristiques de carte de gestion des moteurs :
 * alimentation entre 5.5v et 26v
