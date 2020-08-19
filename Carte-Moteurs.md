@@ -11,7 +11,7 @@ Voici les principales caractéristiques de carte de gestion des moteurs :
 * 3 boutons poussoirs
 * Gyro + Accelerometer MPU6050 (optionnel)
 * 2 connecteurs bus I2C
-* 5 connecteurs PWM (servo moteur ou autre)
+* 4 connecteurs PWM (servo moteur ou autre)
 * 2 connecteurs pour moteur avec encodeur
 * 2 connecteurs pour moteur CC sans encodeur
 * PCB 80 x 120 mm
