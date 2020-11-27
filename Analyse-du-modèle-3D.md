@@ -2,18 +2,18 @@ Afin de réaliser un ensemble de mesures des différents éléments du Rover, le
 
 Cet objet Mesh à été ensuite redimensionné afin que le diamètre d'une roue atteigne 125mm. Ce qui correspond à environ une échelle 1/4 par rapport au modele original.
 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_mesh.png"  height="500">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_mesh.png"  height="500">
 
 Des plans de construction (ou de coupe) sont ensuite positionnés : 
 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_plan_1.png"  height="250">
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_plan_2.png"  height="250"> 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_plan_3.png"  height="250">
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_plan_4.png"  height="250">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_plan_1.png"  height="250">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_plan_2.png"  height="250"> 
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_plan_3.png"  height="250">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_plan_4.png"  height="250">
 
 ***
 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/analyse_3D/Fusion_anim.gif"  height="500">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_anim.gif"  height="500">
 
 ***
 
