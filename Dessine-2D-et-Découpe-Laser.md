@@ -14,6 +14,6 @@ Quelques pièces sont réalisées en découpage laser et donc dessinées à l'ai
 
 ### Intégralité des croquis :
 
-https://github.com/FredJ21/MarsRover2020/tree/master/Mechanic/2D_ LaserCut
+https://github.com/FredJ21/MarsRover2020/tree/master/Mechanic/2D_LaserCut
 
 ***
