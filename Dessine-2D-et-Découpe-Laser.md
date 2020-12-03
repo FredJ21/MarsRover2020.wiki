@@ -6,7 +6,7 @@ Quelques pièces sont réalisées en découpage laser et donc dessinées à l'ai
 
 ***
 
-### Les habillages de coté 
+### L'habillage des cotés du châssis 
 
 ![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_LaserCut/side_cover.png)
 
