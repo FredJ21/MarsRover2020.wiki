@@ -1,12 +1,12 @@
 Quelques pièces sont réalisées en découpage laser et donc dessinées à l'aide de croquis vectoriels.
 
-### la grande bielle de suspension
+### La grande bielle de suspension
 
 ![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_LaserCut/bielle.png)
 
 ***
 
-### les habillages de coté 
+### Les habillages de coté 
 
 ![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_LaserCut/side_cover.png)
 
