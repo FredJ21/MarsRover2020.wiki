@@ -11,7 +11,7 @@ Cette mission est dans la continuité des nombreuses autres sondes et robots rou
 * 2011 -  Curiosity (MLS : Mars Science Laboratory - 900kg)
 * 2020 -  Mars Rover 2020 Perseverance (plus d’une tonne !)
 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/images//0_Rovers.png"  height="350">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Resources/images/0_Rovers.png"  height="350">
 
 
 ***
@@ -20,7 +20,7 @@ L’échelle de reproduction de mon projet est d’environ 1/4 , 77 cm de long, 
 
 Chaque pièce doit donc être **redessinée avec la plus grande précision possible** tout en prenant compte les multiples contraintes physiques liés à la réalisation. En effet, quelques adaptations mécaniques et électriques sont appliquées, mais tout en restant très proche du modèle original.
 
-<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/images/DIY_3D.jpg"  height="200">
+<img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Resources/images/DIY_3D.jpg"  height="200">
 Ce projet rentre dans une démarche de conception & réalisation numérique du type DIY “Do It yourself” (faites le vous-même) en lien avec l’activité des nombreux Fablabs.
 La majorité des pièces sont réalisées en **impression 3D** ou en **découpe Laser**, ce qui rend facile et très accessible leur production. 
 Les composants mécaniques ou électroniques, moteurs, micros contrôleurs sont des pièces courantes et bon marché, que l’on pourra, le cas échéant, remplacer par un modèle équivalent. 
