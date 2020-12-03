@@ -2,13 +2,13 @@ Quelques pièces sont réalisées en découpage laser et donc dessinées à l'ai
 
 ### la grande bielle de suspension
 
-![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_ LaserCut/bielle.png)
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_LaserCut/bielle.png)
 
 ***
 
 ### les habillages de coté 
 
-![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_ LaserCut/side_cover.png)
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/2D_LaserCut/side_cover.png)
 
 ***
 
