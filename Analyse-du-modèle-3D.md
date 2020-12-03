@@ -2,6 +2,8 @@ Afin de réaliser un ensemble de mesures des différents éléments du Rover, le
 
 Cet objet Mesh à été ensuite redimensionné afin que le diamètre d'une roue atteigne 125mm. Ce qui correspond à environ une échelle 1/4 par rapport au modele original.
 
+
+
 <img src="https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Analysis/Fusion_mesh.png"  height="500">
 
 Des plans de construction (ou de coupe) sont ensuite positionnés : 

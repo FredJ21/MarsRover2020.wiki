@@ -48,3 +48,8 @@ Après mise en place des plans de construction (coupes) lors de l' [[Analyse du 
 
 ***
 
+### Intégralité des croquis :
+
+https://github.com/FredJ21/MarsRover2020/tree/master/Mechanic/measures
+
+***

@@ -24,9 +24,9 @@ Une feuille de route est également fournie :
 
 
 
-Ce projet et ses nombreux documents sont une très grandes aide et une très bonne source d'inspiration.
+Ce projet et ses nombreux documents sont d'une très grandes aide et d'une très bonne source d'inspiration.
 
-Mais seul l'aspect fonctionnel est reproduit, le véhicule à 6 roues est plutôt éloigné de l'aspect physique des vrais rover Curiosity ou Perseverance ! 
+Mais seul l'aspect fonctionnel est reproduit !!! le véhicule à 6 roues est plutôt éloigné de l'aspect physique des vrais rover Curiosity ou Perseverance !!!
 
 ![img](https://raw.githubusercontent.com/nasa-jpl/open-source-rover/master/images/onshape/rover.png)
 

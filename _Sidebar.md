@@ -7,6 +7,7 @@ Menu
 * [[Périmètre du projet]]
 * [[Analyse du modèle 3D]]
   * [[Mesures et dimensions]]
+* [[Dessine 2D et Découpe Laser]]
 * [[Modélisation 3D]]
   * [[Impression 3D]]
 * [[Electronique]]
