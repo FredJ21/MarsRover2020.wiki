@@ -21,7 +21,7 @@ Voici quelques exemples de réalisation
 
 ***
 ### Chassis
-![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Screenshot/Assembly_Chassis.png)
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Screenshot/Assembly-Chassis.png)
 
 ***
 ### Assemblage global
@@ -29,7 +29,7 @@ Voici quelques exemples de réalisation
 
 ***
 ### RTG 
-![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Screenshot/RTG.png)
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Mechanic/3D_Screenshot/RTG.jpg)
 
 
 
