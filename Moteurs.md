@@ -23,13 +23,31 @@ Key specifications:
 
 ![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Photos_Motors/Pololu_4755.png)
 
-
-
-
-
 https://www.pololu.com/product/4755
 
 https://www.pololu.com/category/116/37d-metal-gearmotors
+
+***
+### Servos moteurs
+
+Les 4 moteurs de direction sont des servos de type MG996R
+
+Spécifications :
+
+> • Weight: 55 g
+> • Dimension: 40.7 x 19.7 x 42.9 mm approx.
+> • Stall torque: 9.4 kgf·cm (4.8 V ), 11 kgf·cm (6 V)
+> • Operating speed: 0.17 s/60º (4.8 V), 0.14 s/60º (6 V)
+> • Operating voltage: 4.8 V a 7.2 V
+> • Running Current 500 mA – 900 mA (6V)
+> • Stall Current 2.5 A (6V)
+> • Dead band width: 5 μs
+> • Stable and shock proof double ball bearing design
+> • Temperature range: 0 ºC – 55 ºC
+
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Photos_Motors/servo.png)
+
+![img](https://raw.githubusercontent.com/FredJ21/MarsRover2020/master/Electronic/Photos_Motors/MG996R.png)
 
 ***
 
