@@ -33,3 +33,8 @@ Les moteurs de direction Dynamixel nécessitent une tension de 7.5v. Un régulat
 
 ***
 
+### Sources :
+
+https://github.com/FredJ21/MarsRover2020/tree/master/Electronic
+
+***
