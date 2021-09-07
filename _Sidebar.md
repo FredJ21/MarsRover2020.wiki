@@ -1,6 +1,7 @@
 Menu
 
 * [[Home]] 
+* [[LICENSE]] 
 * [[Introduction]]
 * [[Les différentes ressources techniques]]
   * [[Le JPL Open Source Rover Project]] 
